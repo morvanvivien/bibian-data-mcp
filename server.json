@@ -3,7 +3,7 @@
   "name": "io.github.morvanvivien/bibian-data",
   "title": "Jobs and market data: France, Germany, Spain, Latin America",
   "description": "Public job postings and market data for France, Germany, Spain and Latin America, as JSON.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "repository": {
     "url": "https://github.com/morvanvivien/bibian-data-mcp",
     "source": "github"
@@ -21,7 +21,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.apify.com?tools=bibian/free-work-jobs-scraper,bibian/arbeitsagentur-jobs-scraper,bibian/infoempleo-jobs-scraper,bibian/latam-jobs-bumeran-scraper,bibian/codeur-projects-scraper,bibian/allocine-movies-scraper,bibian/kisskissbankbank-projects-scraper"
+      "url": "https://mcp.apify.com?tools=bibian/free-work-jobs-scraper,bibian/france-jobs-scraper,bibian/germany-jobs-scraper,bibian/spain-jobs-scraper,bibian/arbeitsagentur-jobs-scraper,bibian/infoempleo-jobs-scraper,bibian/latam-jobs-bumeran-scraper,bibian/codeur-projects-scraper,bibian/allocine-movies-scraper,bibian/kisskissbankbank-projects-scraper"
     }
   ]
 }
